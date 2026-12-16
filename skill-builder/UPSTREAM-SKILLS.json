@@ -1,0 +1,212 @@
+﻿[
+    {
+        "Skill":  "csharp-expert",
+        "Source":  "dotnet/skills:plugins/dotnet/skills/csharp-expert",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "csharp-refactoring",
+        "Source":  "dotnet/skills:plugins/dotnet/skills/csharp-refactoring",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "dotnet-breaking-changes",
+        "Source":  "dotnet/skills:plugins/dotnet/skills/dotnet-breaking-changes",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "msbuild",
+        "Source":  "dotnet/skills:plugins/dotnet/skills/msbuild",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "setup-local-sdk",
+        "Source":  "dotnet/skills:plugins/dotnet/skills/setup-local-sdk",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "binlog-failure-analysis",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/binlog-failure-analysis",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "binlog-generation",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/binlog-generation",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "build-parallelism",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/build-parallelism",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "build-perf-baseline",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/build-perf-baseline",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "build-perf-diagnostics",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/build-perf-diagnostics",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "check-bin-obj-clash",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/check-bin-obj-clash",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "copy-to-output-directory",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/copy-to-output-directory",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "directory-build-organization",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/directory-build-organization",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "eliminate-redundant-restores",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/eliminate-redundant-restores",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "eval-performance",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/eval-performance",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "extension-points",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/extension-points",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "find-repeated-work-within-one-build",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/find-repeated-work-within-one-build",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "including-generated-files",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/including-generated-files",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "incremental-build",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/incremental-build",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "item-management",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/item-management",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "msbuild-antipatterns",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/msbuild-antipatterns",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "msbuild-modernization",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/msbuild-modernization",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "property-patterns",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/property-patterns",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "resolve-project-references",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/resolve-project-references",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "target-authoring",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/target-authoring",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "troubleshoot-binlog-mcp",
+        "Source":  "dotnet/skills:plugins/dotnet-msbuild/skills/troubleshoot-binlog-mcp",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "dotnet-testability",
+        "Source":  "dotnet/skills:plugins/dotnet-test/skills/dotnet-testability",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "dotnet-test-runner",
+        "Source":  "dotnet/skills:plugins/dotnet-test/skills/dotnet-test-runner",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "test-authoring",
+        "Source":  "dotnet/skills:plugins/dotnet-test/skills/test-authoring",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "test-evidence",
+        "Source":  "dotnet/skills:plugins/dotnet-test/skills/test-evidence",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "test-review",
+        "Source":  "dotnet/skills:plugins/dotnet-test/skills/test-review",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "convert-blazor-server-to-webapp",
+        "Source":  "dotnet/skills:plugins/dotnet-aspnetcore/skills/convert-blazor-server-to-webapp",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "dotnet-webapi",
+        "Source":  "dotnet/skills:plugins/dotnet-aspnetcore/skills/dotnet-webapi",
+        "Revision":  "cc7c2a0edeeaf723c76201d5fc7e2156146f305b"
+    },
+    {
+        "Skill":  "typescript-build-references",
+        "Source":  "microsoft/typescript-skills:plugins/typescript/skills/typescript-build-references",
+        "Revision":  "7b3a142e06eb6c03ff4bd0d4e5ea373b32c1c0c9"
+    },
+    {
+        "Skill":  "typescript-project-setup",
+        "Source":  "microsoft/typescript-skills:plugins/typescript/skills/typescript-project-setup",
+        "Revision":  "7b3a142e06eb6c03ff4bd0d4e5ea373b32c1c0c9"
+    },
+    {
+        "Skill":  "typescript-publish-types",
+        "Source":  "microsoft/typescript-skills:plugins/typescript/skills/typescript-publish-types",
+        "Revision":  "7b3a142e06eb6c03ff4bd0d4e5ea373b32c1c0c9"
+    },
+    {
+        "Skill":  "typescript-report-issue",
+        "Source":  "microsoft/typescript-skills:plugins/typescript/skills/typescript-report-issue",
+        "Revision":  "7b3a142e06eb6c03ff4bd0d4e5ea373b32c1c0c9"
+    },
+    {
+        "Skill":  "typescript-strict",
+        "Source":  "microsoft/typescript-skills:plugins/typescript/skills/typescript-strict",
+        "Revision":  "7b3a142e06eb6c03ff4bd0d4e5ea373b32c1c0c9"
+    },
+    {
+        "Skill":  "typescript-update",
+        "Source":  "microsoft/typescript-skills:plugins/typescript/skills/typescript-update",
+        "Revision":  "7b3a142e06eb6c03ff4bd0d4e5ea373b32c1c0c9"
+    },
+    {
+        "Skill":  "conventional-commit",
+        "Source":  "github/awesome-copilot:skills/conventional-commit",
+        "Revision":  "ecb02268b515947916b88e818aa253de7cab48e0"
+    },
+    {
+        "Skill":  "conventional-branch",
+        "Source":  "github/awesome-copilot:skills/conventional-branch",
+        "Revision":  "ecb02268b515947916b88e818aa253de7cab48e0"
+    },
+    {
+        "Skill":  "codeql",
+        "Source":  "github/awesome-copilot:skills/codeql",
+        "Revision":  "ecb02268b515947916b88e818aa253de7cab48e0"
+    }
+]
